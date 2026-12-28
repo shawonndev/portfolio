@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shawon | Backend Developer</title>
+  <meta name="description" content="Shawon, backend developer in Dhaka. APIs, databases and app logic with Node.js, Express and MongoDB.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230B1220'/><text x='8' y='23' font-size='20' font-family='monospace' fill='%232DD4BF'>S</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#home">Shawon<span>.</span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+  <nav id="menu">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#video">Video</a><a href="#journey">Journey</a><a href="#blog">Blog</a><a href="#bugs">Bug Diary</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="progress" id="progress"></div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p class="role mono">&gt; <span id="typed">Backend Developer</span><b class="caret"></b></p>
+      <h1><span>Hi, I'm Shawon.</span> I build what runs <em>behind the screen.</em></h1>
+      <p class="lead">Secure REST APIs, databases and app logic with Node.js, Express and PostgreSQL.</p>
+      <div class="actions">
+        <a class="btn primary" href="assets/Shawon_Resume.pdf" download="Shawon_Resume.pdf">Download Resume</a>
+        <a class="btn" href="#projects">View Projects</a>
+        <a class="text-link" href="assets/Shawon_Resume.pdf" target="_blank" rel="noopener">View CV</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/mcubd" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/abdullah-swn" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:flameriser78@gmail.com">Email</a>
+        <!-- add Facebook / X links here -->
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="photo">
+        <span class="initial">S</span>
+        <small>assets/photo.jpg</small>
+        <img src="assets/photo.jpg" alt="Portrait of Shawon" data-optional>
+      </div>
+      <pre class="api-card mono" aria-label="Summary shown as an API response"><span class="m">GET</span> /api/shawon  <span class="ok">200</span>
+{
+  "role": <span class="s">"Backend Developer"</span>,
+  "city": <span class="s">"Dhaka"</span>,
+  "stack": [<span class="s">"Node"</span>, <span class="s">"Express"</span>, <span class="s">"PostgreSQL"</span>]
+}</pre>
+    </div>
+
+    <ul class="stats">
+      <li><b>3 yrs</b><span>JavaScript / Node.js</span></li>
+      <li><b>40+</b><span>projects on GitHub</span></li>
+      <li><b>Web · Android · Desktop</b><span>platforms I've built for</span></li>
+    </ul>
+  </section>
+
+<section id="about" class="reveal">
+    <h2>About me</h2>
+    <div class="about">
+      <div>
+        <p>I'm a backend developer based in Dhaka, working with Node.js and Express. I build APIs with a clear, modular architecture (routes, controllers, services and repositories) and secure them with JWT authentication and role-based access control. I work with PostgreSQL and am currently expanding my skills in Drizzle ORM and Docker, with a foundational knowledge of React.</p>
+        <p>In 2024, I independently built ACS, an unofficial Android app for streaming and downloading encrypted lectures, over six months. Using Media3 ExoPlayer, AES encryption and FFmpeg, I enabled playback of encrypted, partially downloaded videos without saving a decrypted copy to the device.</p>
+        <p>I've been coding since 2020 and completed my HSC at Mirpur College in 2026. What began as a way to earn a living quickly became something I genuinely enjoy. I'm motivated by a personal goal of sending my parents to Hajj through my work, and I'm looking for opportunities to build reliable software and grow with a strong team.</p>
+        <p>Have something that needs a solid backend? <a href="#contact">Let's talk.</a></p>
+      </div>
+      <aside class="card">
+        <h3>Away from the keyboard</h3>
+        <ul class="chips"><li>Anime</li><li>Movies</li></ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="skills" class="reveal">
+    <h2>Skills</h2>
+    <div class="card meters">
+      <h3>Languages, by time used</h3>
+      <div class="meter"><span>JavaScript / Node.js</span><i style="--w:100%"></i><small>3 years</small></div>
+      <div class="meter"><span>Python</span><i style="--w:22%"></i><small>8 months</small></div>
+      <div class="meter"><span>Java</span><i style="--w:11%"></i><small>4 months</small></div>
+    </div>
+    <div class="grid four">
+      <div class="card"><div class="icon">&lt;/&gt;</div><h3>Backend &amp; API</h3><ul class="chips"><li>Express.js</li><li>REST API design</li><li>Architecture</li><li>WebSocket</li></ul></div>
+      <div class="card"><div class="icon">DB</div><h3>Data &amp; BaaS</h3><ul class="chips"><li>MongoDB</li><li>MySQL</li><li>Firebase</li><li>Supabase</li></ul></div>
+      <div class="card"><div class="icon">APP</div><h3>App &amp; Desktop</h3><ul class="chips"><li>Android (Java)</li><li>Tauri</li><li>React</li><li>Monaco Editor</li></ul></div>
+      <div class="card"><div class="icon">$_</div><h3>Tools</h3><ul class="chips"><li>Linux</li><li>Git</li><li>GitHub</li><li>Postman</li><li>LaTeX</li></ul></div>
+    </div>
+  </section>
+
+  <section id="projects" class="reveal">
+    <h2>Projects</h2>
+    <div class="grid three">
+      <article class="card project">
+        <div class="shot art-code"><pre class="mono">const save = async (snippet) =&gt; {
+  await db.upsert(snippet);
+  setStatus("saved");
+};</pre><img src="assets/codepad.png" alt="Online Codepad screenshot" data-optional></div>
+        <h3>Online Codepad</h3>
+        <p>A browser code editor to write, save and manage snippets, with autosave.</p>
+        <ul class="chips"><li>React</li><li>Supabase</li><li>Monaco</li></ul>
+        <div class="row"><button class="btn small primary" data-soon="Project details page">View Details</button><a class="text-link" href="https://codepads.vercel.app/" target="_blank" rel="noopener">Live demo ↗</a></div>
+      </article>
+      <article class="card project">
+        <div class="shot art-chat"><span></span><span></span><span></span><img src="assets/chat.png" alt="Real-Time Chat screenshot" data-optional></div>
+        <h3>Real-Time Chat</h3>
+        <p>Instant messaging with text, images, video and file sharing.</p>
+        <ul class="chips"><li>Firebase</li><li>Firestore</li><li>Storage</li></ul>
+        <div class="row"><button class="btn small primary" data-soon="Project details page">View Details</button><a class="text-link" href="https://mcubd.vercel.app/chat/" target="_blank" rel="noopener">Live demo ↗</a></div>
+      </article>
+      <article class="card project">
+        <div class="shot art-video"><b></b><i></i><img src="assets/acs.png" alt="ACS video player screenshot" data-optional></div>
+        <h3>ACS Offline Video Player</h3>
+        <p>Offline playback for an education app, keeping course videos protected.</p>
+        <ul class="chips"><li>Android</li><li>Java</li><li>Offline caching</li></ul>
+        <div class="row"><button class="btn small primary" data-soon="Project details page">View Details</button><a class="text-link" href="https://youtube.com/shorts/F1GeA80C3kY" target="_blank" rel="noopener">Watch demo ↗</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="video" class="reveal">
+    <h2>Video resume</h2>
+    <!-- Put your YouTube video ID in script.js -->
+    <div class="video card" id="videoBox"><span class="play"></span><p>My 90-second introduction is coming soon.</p></div>
+  </section>
+
+  <section id="journey" class="reveal">
+    <h2>Experience &amp; education</h2>
+    <ol class="timeline">
+      <li><span class="tag">Experience</span><h3>Video module for ACS, an online education platform</h3><p>Built progressive offline playback with protected storage. <mark>[your role and dates]</mark></p></li>
+      <li><span class="tag">Open source</span><h3>40+ projects on GitHub</h3><p>Backend tools, automation scripts and Tauri desktop apps.</p></li>
+      <li><span class="tag">Education</span><h3>Higher Secondary Certificate (HSC), Batch 2026</h3><p>Mirpur, Dhaka. <mark>[college name]</mark></p></li>
+    </ol>
+  </section>
+
+  <section id="blog" class="reveal">
+    <h2>Stories</h2>
+    <div class="grid two">
+      <!-- <article class="card story"><span class="tag">Story 1</span><h3>How I started coding</h3><p>Where it began and my hardest early days.</p><button class="text-link" data-soon="This story">Read story →</button></article> -->
+
+        <article class="card story"><span class="tag">Story 1</span><h3>How I started coding</h3><p>Where it began, and how it became my hobby.</p><a class="text-link" href="story-coding.html">Read story →</a></article>
+      <!-- <article class="card story"><span class="tag">Story 2</span><h3>A failure that changed me</h3><p>What went wrong, and what I do differently now.</p><button class="text-link" data-soon="This story">Read story →</button></article> -->
+
+
+      <article class="card story"><span class="tag">Story 2</span><h3>Six Months, One Developer</h3><p>How I built my first Android app to keep students learning offline.</p><a class="text-link" href="story-acs.html">Read story →</a></article>
+      
+    </div>
+  </section>
+
+
+
+
+  <section id="bugs" class="reveal">
+    <h2>Bug Diary</h2>
+    <p class="sub">Real problems I hit and how I got past them. Pick one.</p>
+    <div class="terminal mono">
+      <div class="term-bar"><i></i><i></i><i></i><span>shawon@dhaka: ~/bug-diary</span></div>
+      <div class="term-body">
+        <div class="bug-list" id="bugList"></div>
+        <div class="bug-out" id="bugOut" aria-live="polite">JavaScript is needed to show the diary.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
+    <h2>Get in touch</h2>
+    <p class="sub">Open to backend and software development opportunities.</p>
+    <div class="grid three">
+      <div class="card contact"><span class="tag">Email</span><a href="mailto:flameriser78@gmail.com">flameriser78@gmail.com</a><button class="text-link" id="copyMail">Copy address</button></div>
+      <div class="card contact"><span class="tag">Phone</span><a href="tel:+8801703625690">+880 1703 625690</a><small>Call me</small></div>
+      <div class="card contact"><span class="tag">WhatsApp</span><a href="https://wa.me/8801703625690" target="_blank" rel="noopener">Start a chat ↗</a><small>Send a message</small></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>© <span id="year">2026</span> Shawon</span>
+  <span><a href="https://github.com/mcubd" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/abdullah-swn" target="_blank" rel="noopener">LinkedIn</a> · <a href="#home">Back to top ↑</a></span>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>

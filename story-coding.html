@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How I Started Coding | Shawon</title>
+  <meta name="description" content="How Shawon started coding in 2020, and why he stayed.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230B1220'/><text x='8' y='23' font-size='20' font-family='monospace' fill='%232DD4BF'>S</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header class="nav" id="nav">
+  <a class="logo" href="index.html#home">Shawon<span>.</span></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+  <nav id="menu">
+    <a href="index.html#about">About</a><a href="index.html#skills">Skills</a><a href="index.html#projects">Projects</a><a href="index.html#video">Video</a><a href="index.html#journey">Journey</a><a href="index.html#blog">Blog</a><a href="index.html#bugs">Bug Diary</a><a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <article class="post">
+    <a class="text-link" href="index.html#blog">← Back to stories</a>
+    <span class="tag">Story 1</span>
+    <h1>How I started coding</h1>
+    <p>In 2020, after my SSC, I dropped out of college and started coding. The goal was simple: make money.</p>
+    <p class="twist">Turns out , I was good at it.</p>
+    <p>Things clicked. I’d try something, see it work and immediately want to build something bigger. Coding felt like a video game I didn’t want to pause. Each new concept unlocked another level, and the harder the problem, the more fun it was to solve.</p>
+    <p>Before long, money wasn’t the only reason I sat down to code. It had become my hobby, the thing I chose to do with my free time.</p>
+    <p>In 2024, I put those skills to a real test and built ACS, a fan-made app for encrypted lectures, on my own in six months. Making video play was one thing. Making it play while encrypted and only partly downloaded, with someone skipping ahead, was my kind of challenge.</p>
+    <p>In 2026, I passed my HSC, and I also got serious about where coding could take me. My dream is to send my parents to Hajj with what I earn from it.</p>
+    <p class="closer">I started for the money and stayed for the game. Now I’m playing for something bigger.</p>
+    <a class="btn" href="index.html#blog">← Back to stories</a>
+  </article>
+</main>
+
+<footer>
+  <span>© 2026 Shawon</span>
+  <span><a href="https://github.com/mcubd" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/abdullah-swn" target="_blank" rel="noopener">LinkedIn</a> · <a href="#top">Back to top ↑</a></span>
+</footer>
+
+<script>
+  const burger = document.querySelector("#burger"), menu = document.querySelector("#menu");
+  burger.addEventListener("click", () => {
+    const open = menu.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open);
+    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  });
+</script>
+</body>
+</html>
